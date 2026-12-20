@@ -1,0 +1,1942 @@
+{
+    "favorites": 1067,
+    "pastContestEntries": [{
+        "urlString": "clocks2020",
+        "bannerUrl": "https://content.instructables.com/F6J/CONE/K76E1WU6/F6JCONEK76E1WU6.jpg",
+        "title": "Clocks Contest",
+        "locale": "en_US",
+        "type": "CONTEST",
+        "studentPrizeCount": 0,
+        "bannerUrlLarge": "https://content.instructables.com/F6J/CONE/K76E1WU6/F6JCONEK76E1WU6.jpg",
+        "studentOnly": false,
+        "indexTags": ["internal"],
+        "bannerUrlSmall": "https://content.instructables.com/F6J/CONE/K76E1WU6/F6JCONEK76E1WU6.jpg",
+        "id": "V5XF2SFK76E1YNH",
+        "headerFileId": "FKDR1Y7K76E1WU5",
+        "state": "closed",
+        "deadline": "2020-04-27 23:59:00",
+        "onlyUS": false,
+        "bannerUrlMedium": "https://content.instructables.com/F6J/CONE/K76E1WU6/F6JCONEK76E1WU6.jpg",
+        "headerUrlMedium": "https://content.instructables.com/FKD/R1Y7/K76E1WU5/FKDR1Y7K76E1WU5.jpg",
+        "bannerFileId": "F6JCONEK76E1WU6",
+        "headerUrl": "https://content.instructables.com/FKD/R1Y7/K76E1WU5/FKDR1Y7K76E1WU5.jpg",
+        "headerUrlLarge": "https://content.instructables.com/FKD/R1Y7/K76E1WU5/FKDR1Y7K76E1WU5.jpg",
+        "prizeCount": 19,
+        "hasAppleProducts": false,
+        "headerUrlSmall": "https://content.instructables.com/FKD/R1Y7/K76E1WU5/FKDR1Y7K76E1WU5.jpg",
+        "startDate": "2020-03-02 00:00:00",
+        "resourceType": "InstructablesContest"
+    }],
+    "featureFlag": true,
+    "keywords": [
+        "Wall Clock",
+        "Magent",
+        "Arduino",
+        "Ball Bearing",
+        "Walnut",
+        "Veneer",
+        "Woodworking",
+        "Clock",
+        "tomatoskins"
+    ],
+    "commentingEnabled": true,
+    "homePageFeaturedBy": "Penolopy Bulnick",
+    "urlString": "Mesmerizing-Magnetic-Wall-Clock",
+    "downloadUrl": "https://content.instructables.com/F8T/ZJ1Y/KA87RU5V/F8TZJ1YKA87RU5V.jpg",
+    "publishDate": "2020-03-26 10:48:46.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/",
+    "title": "Mesmerizing Magnetic Wall Clock",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": true,
+    "indexTags": ["internal"],
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FHKHNQQK84NFVPS.jpeg",
+        "modifiedDate": "2020-05-15 12:50:24.0",
+        "width": 3355,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F8T/ZJ1Y/KA87RU5V/F8TZJ1YKA87RU5V.jpg",
+        "imageNotes": [],
+        "id": "F8TZJ1YKA87RU5V",
+        "height": 2800
+    },
+    "maxStepsAllowed": 151,
+    "id": "EMNO2AAK7VXOGP8",
+    "editVersion": 2942,
+    "homePageFeaturedDate": "2020-03-26 11:09:23.0",
+    "views": 125381,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "Penolopy Bulnick",
+    "comments": 196,
+    "author": {
+        "website": {
+            "title": "tomatoskins",
+            "url": "http://www.instagram.com/tomatoskins/"
+        },
+        "downloadUrl": "https://content.instructables.com/FUM/V0VU/JY7FN8JU/FUMV0VUJY7FN8JU.jpg",
+        "about": "My name is Troy. I'm a Mechatronics and Aerospace Engineer. I make things out of wood and electronics and spend time outdoors (especially SCUBA diving).",
+        "id": "MT2L2OSFT7PQKOZ",
+        "screenName": "tomatoskins",
+        "isAdmin": false,
+        "followersCount": 3264,
+        "recent": [
+            {
+                "urlString": "3D-Printed-Trebuchet",
+                "downloadUrl": "https://content.instructables.com/FFG/48PS/MGJQBXU0/FFG48PSMGJQBXU0.jpg",
+                "title": "3D Printed Trebuchet"
+            },
+            {
+                "urlString": "Something-With-Nails",
+                "downloadUrl": "https://content.instructables.com/FRZ/61BH/M4LBY5W1/FRZ61BHM4LBY5W1.jpg",
+                "title": "Something With Nails"
+            },
+            {
+                "urlString": "Bolt-Puzzle",
+                "downloadUrl": "https://content.instructables.com/F48/L5N3/KYMZJKQR/F48L5N3KYMZJKQR.jpg",
+                "title": "Puzzle Design With the Engineering Process"
+            },
+            {
+                "urlString": "Nail-in-Solid-Brick-Puzzle",
+                "downloadUrl": "https://content.instructables.com/FG4/B05R/KST8Z6XT/FG4B05RKST8Z6XT.jpg",
+                "title": "Nail in Solid Brick Puzzle"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 116,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "Edit 1 Square.jpg",
+                    "modifiedDate": "2020-03-23 16:50:58.0",
+                    "width": 3360,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHK/HNQQ/K84NFVPS/FHKHNQQK84NFVPS.jpg",
+                    "imageNotes": [],
+                    "id": "FHKHNQQK84NFVPS",
+                    "height": 2800
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "DSC_7941 square.jpg",
+                    "modifiedDate": "2020-03-23 16:50:53.0",
+                    "width": 4732,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSP/CL47/K84NFVPP/FSPCL47K84NFVPP.jpg",
+                    "imageNotes": [],
+                    "id": "FSPCL47K84NFVPP",
+                    "height": 3943
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/",
+            "id": "SHAE24SK7VXOGP7",
+            "title": "Mesmerizing Magnetic Wall Clock",
+            "body": "<p>Mechanical clocks have always fascinated me. The way all of the internal gears, springs, and escapements work together to result in a constant reliable timepiece has always seemed out of reach for my limited skill set. Thankfully modern electronics and 3D printed parts can bridge the gap to create something simple that doesn't rely on small precise metallic parts.<\/p>\n<p>This minimalist wall clock hides a pair of 3D printed ring gears driven by inexpensive stepper motors that rotate magnets behind a classic walnut veneer.<\/p>\n<p>Initially inspired by <a href=\"https://flytestore.com/pages/story-levitating-timepiece\" rel=\"nofollow noopener noreferrer\">STORY Clock<\/a>, I wanted a time piece that indicated the time of day using ball bearings only vs the digital readout and slow moving ball bearing their product uses.<\/p>\n<p style=\"text-align: center;\"><img src=\"https://content.instructables.com/ORIG/FMN/WT3W/K84NJK1Q/FMNWT3WK84NJK1Q.gif\"><\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 94,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_181140.jpg",
+                    "modifiedDate": "2020-03-19 10:01:01.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8Y/2635/K7VXRHPD/F8Y2635K7VXRHPD.jpg",
+                    "imageNotes": [],
+                    "id": "F8Y2635K7VXRHPD",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_181122.jpg",
+                    "modifiedDate": "2020-03-19 10:01:15.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCL/EBVN/K7VXRHQN/FCLEBVNK7VXRHQN.jpg",
+                    "imageNotes": [],
+                    "id": "FCLEBVNK7VXRHQN",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_181001.jpg",
+                    "modifiedDate": "2020-03-19 10:01:10.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F30/8K4X/K7VXRHQ1/F308K4XK7VXRHQ1.jpg",
+                    "imageNotes": [],
+                    "id": "F308K4XK7VXRHQ1",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_181049.jpg",
+                    "modifiedDate": "2020-03-19 10:01:14.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSH/5YJA/K7VXRHQH/FSH5YJAK7VXRHQH.jpg",
+                    "imageNotes": [],
+                    "id": "FSH5YJAK7VXRHQH",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_180922.jpg",
+                    "modifiedDate": "2020-03-19 10:01:08.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQV/D8C6/K7VXRHPX/FQVD8C6K7VXRHPX.jpg",
+                    "imageNotes": [],
+                    "id": "FQVD8C6K7VXRHPX",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_152148.jpg",
+                    "modifiedDate": "2020-03-18 14:20:09.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FNL/6ATW/K7VXONPZ/FNL6ATWK7VXONPZ.jpg",
+                    "imageNotes": [],
+                    "id": "FNL6ATWK7VXONPZ",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_125716.jpg",
+                    "modifiedDate": "2020-03-18 14:20:07.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSP/4ER0/K7VXONPU/FSP4ER0K7VXONPU.jpg",
+                    "imageNotes": [],
+                    "id": "FSP4ER0K7VXONPU",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_155345.jpg",
+                    "modifiedDate": "2020-03-18 14:20:03.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FEB/TLLO/K7VXONPN/FEBTLLOK7VXONPN.jpg",
+                    "imageNotes": [],
+                    "id": "FEBTLLOK7VXONPN",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200206_165600(0).jpg",
+                    "modifiedDate": "2020-03-18 12:20:03.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWS/2KRQ/K7VXOHGH/FWS2KRQK7VXOHGH.jpg",
+                    "imageNotes": [],
+                    "id": "FWS2KRQK7VXOHGH",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_161341.jpg",
+                    "modifiedDate": "2020-03-18 14:20:04.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F40/1JCO/K7VXONPO/F401JCOK7VXONPO.jpg",
+                    "imageNotes": [],
+                    "id": "F401JCOK7VXONPO",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step1/Tools-and-Materials/",
+            "id": "SMN1LZHK7VXOGPG",
+            "title": "Tools and Materials",
+            "body": "<p>Materials:<\/p>\n<ul>\n <li>13 x 13 x 2 in. Plywood/Particle Board (I glued together 3 pieces of scrap wood)<\/li>\n <li>13 x 13 in. Hardboard<\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B07KCH534K/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=8c4c4305a9dccbb8147b3bdac37c9219&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Arduino Nano<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B07V68443F/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=c62127dc89dd1a3c3ea88196e6ae4a8b&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Real Time Clock<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B01CP18J4A/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=9e3008ccbfabe3cf368813dc41564007&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Stepper Motors and Drivers<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B07QNX6HWT/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=5843604c331d44bbb1026d72b0917292&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Hall Effect Sensors<\/a><\/li>\n <li><a href=\"https://www.kjmagnetics.com/proddetail.asp?prod=D44-N52\" rel=\"nofollow noopener noreferrer\">Magnets<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B07MCLGC8F/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=8ddacb2593d5cd831664658ab0e863d0&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Power Cable<\/a><\/li>\n <li><a href=\"https://www.amazon.com/dp/B0773J79KC/ref=as_li_ss_tl?_encoding=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=20c2e5a37935543cb0fb2a163070066f&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">AC Adapter<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B07MPS3QD8/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=65d3cb2e2bdb04a448ddbe0f79bc5c0a&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Plug<\/a><\/li>\n <li><a href=\"https://www.amazon.com/gp/product/B00CR8ZRC4/ref=as_li_ss_tl?ie=UTF8&amp;psc=1&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=595afd6f2c6a70d2844bfda6b1a3d3b9&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Assorted Machine Screws<\/a><\/li>\n <li>Assorted Wood Screws<\/li>\n <li>3D Printed Parts (Last Step)<\/li>\n <li><a href=\"https://www.amazon.com/Walnut-12-x-4pcs/dp/B081TVZFPX/ref=as_li_ss_tl?crid=OMHO5EYMHPQ4&amp;dchild=1&amp;keywords=walnut+veneer&amp;qid=1584581449&amp;sprefix=walnut+v,tools,213&amp;sr=8-2-spons&amp;psc=1&amp;spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUFJUlZIT0RVWVo5TUYmZW5jcnlwdGVkSWQ9QTAzMzUzNTExN1RaMVBCWDNNRE1EJmVuY3J5cHRlZEFkSWQ9QTEwMTU3MDMyMTI2M1pXTk9FTDY0JndpZGdldE5hbWU9c3BfYXRmJmFjdGlvbj1jbGlja1JlZGlyZWN0JmRvTm90TG9nQ2xpY2s9dHJ1ZQ==&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=e7cb53b05c03a8281cd3feb60d9b4315&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Veneer<\/a> (12 x 12 in. - face, 40 in. long strip)<\/li>\n <li><a href=\"https://www.amazon.com/Deft-Interior-Semi-Gloss-12-25-Ounce-Aerosol/dp/B000ZYWE00/ref=as_li_ss_tl?dchild=1&amp;keywords=lacquer+deft&amp;qid=1584581658&amp;sr=8-11&amp;swrs=5104E04A17943125B50A4E93726BAAFA&amp;linkCode=ll1&amp;tag=fsadsfse-20&amp;linkId=6c3cfd1750fd7b71dd0318e0c69202ca&amp;language=en_US\" rel=\"nofollow noopener noreferrer\">Spray Lacquer<\/a><\/li>\n <li>Black Spray Paint<\/li>\n<\/ul>\n<p>Tools:<\/p>\n<ul>\n <li>3D Printer<\/li>\n <li>Compass<\/li>\n <li>X-acto Knife<\/li>\n <li>Glue<\/li>\n <li>Clamps<\/li>\n <li><a href=\"https://www.instructables.com/id/Simple-Band-Saw-Circle-Cutting-Jig/\" rel=\"noopener noreferrer\">Circle Cutting Jig<\/a><\/li>\n <li>Hack Saw<\/li>\n <li><a href=\"https://www.instructables.com/id/Benchtop-Disc-Sander/\" rel=\"noopener noreferrer\">Disc Sander<\/a><\/li>\n <li>Ratchet Clamp<\/li>\n <li>Chisel<\/li>\n <li>Ruler<\/li>\n <li>Sander<\/li>\n <li>Drills<\/li>\n <li>Screwdrivers<\/li>\n <li>Soldering Iron<\/li>\n <li>Hot Glue Gun<\/li>\n<\/ul>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step1/Tools-and-Materials/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 24,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200206_165600(0).jpg",
+                    "modifiedDate": "2020-03-18 12:20:03.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWS/2KRQ/K7VXOHGH/FWS2KRQK7VXOHGH.jpg",
+                    "imageNotes": [],
+                    "id": "FWS2KRQK7VXOHGH",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200206_170120.jpg",
+                    "modifiedDate": "2020-03-18 12:20:06.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FL3/YHS0/K7VXOHGS/FL3YHS0K7VXOHGS.jpg",
+                    "imageNotes": [],
+                    "id": "FL3YHS0K7VXOHGS",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200206_170755(0).jpg",
+                    "modifiedDate": "2020-03-18 12:20:07.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FU1/1FN7/K7VXOHH2/FU11FN7K7VXOHH2.jpg",
+                    "imageNotes": [],
+                    "id": "FU11FN7K7VXOHH2",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_171318.jpg",
+                    "modifiedDate": "2020-03-18 12:20:09.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKH/ZJMV/K7VXOHHB/FKHZJMVK7VXOHHB.jpg",
+                    "imageNotes": [],
+                    "id": "FKHZJMVK7VXOHHB",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step2/Glue-Together-Wood-Frame/",
+            "id": "SZR8ARYK7VXOHC4",
+            "title": "Glue Together Wood Frame",
+            "body": "<p>Glue together three pieces of wood that will form the frame of the clock. I used reclaimed particle board from an old bed frame.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step2/Glue-Together-Wood-Frame/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 34,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_175142.jpg",
+                    "modifiedDate": "2020-03-18 12:20:18.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2U/8VBQ/K7VXOHKE/F2U8VBQK7VXOHKE.jpg",
+                    "imageNotes": [],
+                    "id": "F2U8VBQK7VXOHKE",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_173335.jpg",
+                    "modifiedDate": "2020-03-18 12:20:16.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FRT/QZX8/K7VXOHKA/FRTQZX8K7VXOHKA.jpg",
+                    "imageNotes": [],
+                    "id": "FRTQZX8K7VXOHKA",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_171625.jpg",
+                    "modifiedDate": "2020-03-18 12:20:21.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6O/5S3J/K7VXOHKI/F6O5S3JK7VXOHKI.jpg",
+                    "imageNotes": [],
+                    "id": "F6O5S3JK7VXOHKI",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_171907.jpg",
+                    "modifiedDate": "2020-03-18 12:20:21.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR8/X8X8/K7VXOHKQ/FR8X8X8K7VXOHKQ.jpg",
+                    "imageNotes": [],
+                    "id": "FR8X8X8K7VXOHKQ",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_171955.jpg",
+                    "modifiedDate": "2020-03-18 12:20:23.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FO6/5YFZ/K7VXOHKR/FO65YFZK7VXOHKR.jpg",
+                    "imageNotes": [],
+                    "id": "FO65YFZK7VXOHKR",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_172051.jpg",
+                    "modifiedDate": "2020-03-18 12:20:23.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FD4/DNOB/K7VXOHKY/FD4DNOBK7VXOHKY.jpg",
+                    "imageNotes": [],
+                    "id": "FD4DNOBK7VXOHKY",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_172123.jpg",
+                    "modifiedDate": "2020-03-18 12:20:26.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFB/NOZE/K7VXOHLB/FFBNOZEK7VXOHLB.jpg",
+                    "imageNotes": [],
+                    "id": "FFBNOZEK7VXOHLB",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step3/Cut-Frame-Using-Circle-Cutting-Jig/",
+            "id": "S57VBK2K7VXOHCX",
+            "title": "Cut Frame Using Circle Cutting Jig",
+            "body": "<p>Mark the center of the board and mount to a <a href=\"https://www.instructables.com/id/Simple-Band-Saw-Circle-Cutting-Jig/\" rel=\"noopener noreferrer\">circle cutting jig<\/a>. Cut five circles with the following diameters:<\/p>\n<ul>\n <li>12 in.<\/li>\n <li>11 1/4 in.<\/li>\n <li>9 1/4 in.<\/li>\n <li>7 1/4 in.<\/li>\n <li>5 3/8 in.<\/li>\n<\/ul>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step3/Cut-Frame-Using-Circle-Cutting-Jig/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 134,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200218_155843.jpg",
+                    "modifiedDate": "2020-03-18 11:50:02.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLA/P0K4/K7VXOGQP/FLAP0K4K7VXOGQP.jpg",
+                    "imageNotes": [],
+                    "id": "FLAP0K4K7VXOGQP",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200218_160122.jpg",
+                    "modifiedDate": "2020-03-18 11:50:03.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1J/UTSU/K7VXOGQQ/F1JUTSUK7VXOGQQ.jpg",
+                    "imageNotes": [],
+                    "id": "F1JUTSUK7VXOGQQ",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step4/Print-and-Assemble-Gears/",
+            "id": "SAMJOJ4K7VXOGPH",
+            "title": "Print and Assemble Gears",
+            "body": "<p>The ring gears are broken into segments so they can be printed on a small printer and snapped together. All parts were printed in ABS to aid in the fusing process shown in the next step. Sand all edges and surfaces of the parts.<\/p>\n<p>Print the following quantities of parts found in step 22:<\/p>\n<ul>\n <li>1 - Hour Ring Gear Segment Magnet<\/li>\n <li>6 - Hour Ring Gear Segment Basic<\/li>\n <li>1 - Hour Retaining Ring Segment Stepper Mount<\/li>\n <li>6 - Hour Retaining Ring Segment Basic<\/li>\n <li>1 - Hour Hall Effect Sensor Holder<\/li>\n <li>1 - Minute Ring Gear Segment Magnet<\/li>\n <li>7 - Minute Ring Gear Segment Basic<\/li>\n <li>1 - Minute Retaining Ring Segment Stepper Mount<\/li>\n <li>6 - Minute Retaining Ring Segment Basic<\/li>\n <li>1 - Minute Hall Effect Sensor Holder<\/li>\n <li>2 - Spur Gear<\/li>\n <li>1 - Electronics Mount<\/li>\n<\/ul>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step4/Print-and-Assemble-Gears/"
+        },
+        {
+            "stepIndex": 5,
+            "wordCount": 32,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_124250.jpg",
+                    "modifiedDate": "2020-03-18 12:00:11.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FSG/3IM4/K7VXOGYE/FSG3IM4K7VXOGYE.jpg",
+                    "imageNotes": [],
+                    "id": "FSG3IM4K7VXOGYE",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200218_164605.jpg",
+                    "modifiedDate": "2020-03-18 12:00:08.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FCJ/OGMS/K7VXOGXM/FCJOGMSK7VXOGXM.jpg",
+                    "imageNotes": [],
+                    "id": "FCJOGMSK7VXOGXM",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200218_174036.jpg",
+                    "modifiedDate": "2020-03-18 12:00:09.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQE/18TJ/K7VXOGXY/FQE18TJK7VXOGXY.jpg",
+                    "imageNotes": [],
+                    "id": "FQE18TJK7VXOGXY",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step5/Glue-Sections-Together/",
+            "id": "S4ATYKUK7VXOGPI",
+            "title": "\"Glue\" Sections Together",
+            "body": "<p>In a glass bottle with some acetone, dissolve failed prints old support material, etc. Paint the acetone mixture on each seam to fuse the pieces together. Once cured, sand each seam flat.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step5/Glue-Sections-Together/"
+        },
+        {
+            "stepIndex": 6,
+            "wordCount": 43,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_181043.jpg",
+                    "modifiedDate": "2020-03-18 13:10:12.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F0I/V7XK/K7VXOIG9/F0IV7XKK7VXOIG9.jpg",
+                    "imageNotes": [],
+                    "id": "F0IV7XKK7VXOIG9",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_181341.jpg",
+                    "modifiedDate": "2020-03-18 13:10:13.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXI/92EH/K7VXOIGA/FXI92EHK7VXOIGA.jpg",
+                    "imageNotes": [],
+                    "id": "FXI92EHK7VXOIGA",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_181827.jpg",
+                    "modifiedDate": "2020-03-18 13:10:15.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKK/HDLO/K7VXOIGB/FKKHDLOK7VXOIGB.jpg",
+                    "imageNotes": [],
+                    "id": "FKKHDLOK7VXOIGB",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step6/Cut-Reliefs-in-Frame/",
+            "id": "S821AYCK7VXOHDQ",
+            "title": "Cut Reliefs in Frame",
+            "body": "<p>Place the ring gears and retaining rings in the frame and cut out reliefs for the stepper motors. I measured and cut the inner ring too large so I shimmed it to size using some maple edge banding I had around the shop.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step6/Cut-Reliefs-in-Frame/"
+        },
+        {
+            "stepIndex": 7,
+            "wordCount": 35,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_182500.jpg",
+                    "modifiedDate": "2020-03-18 13:20:14.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQJ/1887/K7VXOIT3/FQJ1887K7VXOIT3.jpg",
+                    "imageNotes": [],
+                    "id": "FQJ1887K7VXOIT3",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200207_185257.jpg",
+                    "modifiedDate": "2020-03-18 13:20:08.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLX/CVEF/K7VXOIS4/FLXCVEFK7VXOIS4.jpg",
+                    "imageNotes": [],
+                    "id": "FLXCVEFK7VXOIS4",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200218_180130.jpg",
+                    "modifiedDate": "2020-03-18 12:00:10.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYP/U1D4/K7VXOGY2/FYPU1D4K7VXOGY2.jpg",
+                    "imageNotes": [],
+                    "id": "FYPU1D4K7VXOGY2",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step7/Cut-Clearance-for-Hall-Effect-Sensors/",
+            "id": "SBDWPWQK7ZAHDL3",
+            "title": "Cut Clearance for Hall Effect Sensors",
+            "body": "<p>Cut a clearance hole through the inner ring for the minute hall effect sensor and slot for the hour hall effect sensor. I used a chisel, file, and small hand saw to cut these clearances.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step7/Cut-Clearance-for-Hall-Effect-Sensors/"
+        },
+        {
+            "stepIndex": 8,
+            "wordCount": 13,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "20200207_183434.jpg",
+                "modifiedDate": "2020-03-18 13:20:15.0",
+                "width": 4032,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FZQ/3FQQ/K7VXOITU/FZQ3FQQK7VXOITU.jpg",
+                "imageNotes": [],
+                "id": "FZQ3FQQK7VXOITU",
+                "height": 3024
+            }],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step8/Glue-Outer-Ring/",
+            "id": "ST50ZHNK7VXOIJN",
+            "title": "Glue Outer Ring",
+            "body": "<p>Glue and tape the outer ring the size of the minute retaining ring.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step8/Glue-Outer-Ring/"
+        },
+        {
+            "stepIndex": 9,
+            "wordCount": 43,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "20200218_182012.jpg",
+                "modifiedDate": "2020-03-18 13:20:46.0",
+                "width": 4032,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FOX/G8BD/K7VXOJI4/FOXG8BDK7VXOJI4.jpg",
+                "imageNotes": [],
+                "id": "FOXG8BDK7VXOJI4",
+                "height": 3024
+            }],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step9/Cut-Hall-Effect-Sensor-Adjustment-Screws/",
+            "id": "SPR77CFK7VXOIOE",
+            "title": "Cut Hall Effect Sensor Adjustment Screws",
+            "body": "<p>Cut machine screws with a hack saw so they are just longer than the thickness of the retaining ring and hall effect sensor holder. Cut a slot in the threads so it can be adjusted from the threaded end with a flat screwdriver.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step9/Cut-Hall-Effect-Sensor-Adjustment-Screws/"
+        },
+        {
+            "stepIndex": 10,
+            "wordCount": 74,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200209_214605.jpg",
+                    "modifiedDate": "2020-03-18 13:20:13.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPU/44HT/K7VXOISU/FPU44HTK7VXOISU.jpg",
+                    "imageNotes": [],
+                    "id": "FPU44HTK7VXOISU",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200210_172641.jpg",
+                    "modifiedDate": "2020-03-18 13:20:28.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6R/AQM5/K7VXOIY9/F6RAQM5K7VXOIY9.jpg",
+                    "imageNotes": [],
+                    "id": "F6RAQM5K7VXOIY9",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200210_171226.jpg",
+                    "modifiedDate": "2020-03-18 13:20:27.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FI1/R97N/K7VXOIX6/FI1R97NK7VXOIX6.jpg",
+                    "imageNotes": [],
+                    "id": "FI1R97NK7VXOIX6",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step10/Glue-Rings-to-Hardboard/",
+            "id": "S9TQ4EJK7VXOIL8",
+            "title": "Glue Rings to Hardboard",
+            "body": "<p>Cut a circle of hardboard just larger than the outer ring. Glue outer and inner ring to hardboard face. Use the minute retaining ring and ring gear to place the inner ring. Pay better attention than I did to not glue the inner ring on backwards. Image two shows a new slot cut for minute hall effect sensor.<\/p>\n<p>Use a disc sander to trim the hardboard down to the size of the outer ring.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step10/Glue-Rings-to-Hardboard/"
+        },
+        {
+            "stepIndex": 11,
+            "wordCount": 18,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200210_174507.jpg",
+                    "modifiedDate": "2020-03-18 13:20:40.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMV/UD9K/K7VXOJ44/FMVUD9KK7VXOJ44.jpg",
+                    "imageNotes": [],
+                    "id": "FMVUD9KK7VXOJ44",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200210_175417(0).jpg",
+                    "modifiedDate": "2020-03-18 13:20:44.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FFD/KP0P/K7VXOJ4F/FFDKP0PK7VXOJ4F.jpg",
+                    "imageNotes": [],
+                    "id": "FFDKP0PK7VXOJ4F",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step11/Glue-Inner-Disc/",
+            "id": "SY18OL2K7VXOIMT",
+            "title": "Glue Inner Disc",
+            "body": "<p>Glue inner disc in place using the hour retaining ring and ring gear to place the inner disc.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step11/Glue-Inner-Disc/"
+        },
+        {
+            "stepIndex": 12,
+            "wordCount": 70,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_152634.jpg",
+                    "modifiedDate": "2020-03-18 13:30:09.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FMS/QS9N/K7VXOJWT/FMSQS9NK7VXOJWT.jpg",
+                    "imageNotes": [],
+                    "id": "FMSQS9NK7VXOJWT",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_153211(0).jpg",
+                    "modifiedDate": "2020-03-18 13:30:10.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FQG/3AI3/K7VXOJZH/FQG3AI3K7VXOJZH.jpg",
+                    "imageNotes": [],
+                    "id": "FQG3AI3K7VXOJZH",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_154710.jpg",
+                    "modifiedDate": "2020-03-18 13:30:11.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FZM/VP74/K7VXOK0R/FZMVP74K7VXOK0R.jpg",
+                    "imageNotes": [],
+                    "id": "FZMVP74K7VXOK0R",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_155106.jpg",
+                    "modifiedDate": "2020-03-18 13:30:13.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F7V/0DQ6/K7VXOK24/F7V0DQ6K7VXOK24.jpg",
+                    "imageNotes": [],
+                    "id": "F7V0DQ6K7VXOK24",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step12/Attach-Veneer/",
+            "id": "SX7DARYK7VXOJ7W",
+            "title": "Attach Veneer",
+            "body": "<p>Cut a strip of veneer wider than the clock is deep and long enough to wrap around the clock (3.14 * diameter of the clock, will return the length needed. Add an inch to be sure that you have enough.) Dry fit the veneer to cut to length. Applying ample glue to the veneer and clamp in place with a strap clamp. Let dry a couple hours to ensure adhesion.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step12/Attach-Veneer/"
+        },
+        {
+            "stepIndex": 13,
+            "wordCount": 16,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "20200227_171607.jpg",
+                "modifiedDate": "2020-03-18 13:30:15.0",
+                "width": 4032,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FED/6ZM8/K7VXOK5Z/FED6ZM8K7VXOK5Z.jpg",
+                "imageNotes": [],
+                "id": "FED6ZM8K7VXOK5Z",
+                "height": 3024
+            }],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step13/Trim-Veneer/",
+            "id": "S31JTFLK7VXOJ9Y",
+            "title": "Trim Veneer",
+            "body": "<p>Using a sharp chisel, trim the excess veneer from the front and back of the clock.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step13/Trim-Veneer/"
+        },
+        {
+            "stepIndex": 14,
+            "wordCount": 40,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_161221.jpg",
+                    "modifiedDate": "2020-03-18 13:40:01.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FE2/50OY/K7VXOKUM/FE250OYK7VXOKUM.jpg",
+                    "imageNotes": [],
+                    "id": "FE250OYK7VXOKUM",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200305_125242.jpg",
+                    "modifiedDate": "2020-03-18 13:40:05.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKS/8CQ5/K7VXOKXH/FKS8CQ5K7VXOKXH.jpg",
+                    "imageNotes": [],
+                    "id": "FKS8CQ5K7VXOKXH",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step14/Cut-Veneer/",
+            "id": "SGHPAL7K7VXOJC0",
+            "title": "Cut Veneer ",
+            "body": "<p>My veneer had some cracks in it. To make it easier to work with, I applied painters tape to hold it together. Using an x-acto knife in a compass, cut the veneer just larger than the face of the clock.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step14/Cut-Veneer/"
+        },
+        {
+            "stepIndex": 15,
+            "wordCount": 80,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200228_172654.jpg",
+                    "modifiedDate": "2020-03-18 13:40:16.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F43/SQNI/K7VXOL53/F43SQNIK7VXOL53.jpg",
+                    "imageNotes": [],
+                    "id": "F43SQNIK7VXOL53",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200305_133054.jpg",
+                    "modifiedDate": "2020-03-18 13:40:17.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6N/EAKK/K7VXOL59/F6NEAKKK7VXOL59.jpg",
+                    "imageNotes": [],
+                    "id": "F6NEAKKK7VXOL59",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step15/Glue-Veneer/",
+            "id": "SE1T4PVK7VXOJE1",
+            "title": "Glue Veneer",
+            "body": "<p>Use the off cut rings to spread out the pressure across the face of the clock. Apply ample glue to the non tape side of the veneer. Orient the grain vertically on the clock face and apply many clamps tightening each one a little at a time. This will ensure the veneer doesn't shift and has even pressure across the face.<\/p>\n<p>I used a couple flat boards on the face side of the clock and some cauls on the back.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step15/Glue-Veneer/"
+        },
+        {
+            "stepIndex": 16,
+            "wordCount": 98,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200306_163453.jpg",
+                    "modifiedDate": "2020-03-18 13:40:25.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F2I/H9KZ/K7VXOLCX/F2IH9KZK7VXOLCX.jpg",
+                    "imageNotes": [],
+                    "id": "F2IH9KZK7VXOLCX",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200306_163744.jpg",
+                    "modifiedDate": "2020-03-18 13:40:30.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F9D/EWAE/K7VXOLDZ/F9DEWAEK7VXOLDZ.jpg",
+                    "imageNotes": [],
+                    "id": "F9DEWAEK7VXOLDZ",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step16/Sand-and-Finish/",
+            "id": "SD7FVLRK7VXOJG2",
+            "title": "Sand and Finish",
+            "body": "<p>Using sandpaper, carefully remove the excess veneer from the face of the clock and sand starting at 220 grit up to 600 grit.<\/p>\n<p>Apply between 10 and 20 coats of lacquer. This will build up the surface that the ball bearing will ride along. Inevitably due to dust and other particles in the air, I think that lines will appear along the path of each ball bearing. Applying more coats of finish should delay this as long as possible. It will also make future refinishing easier. I will update this step if lines ever appear on my clock.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step16/Sand-and-Finish/"
+        },
+        {
+            "stepIndex": 17,
+            "wordCount": 22,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_130216.jpg",
+                    "modifiedDate": "2020-03-18 13:40:34.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FVA/QY1G/K7VXOLL6/FVAQY1GK7VXOLL6.jpg",
+                    "imageNotes": [],
+                    "id": "FVAQY1GK7VXOLL6",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_130544.jpg",
+                    "modifiedDate": "2020-03-18 13:40:35.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBZ/CDPL/K7VXOLL8/FBZCDPLK7VXOLL8.jpg",
+                    "imageNotes": [],
+                    "id": "FBZCDPLK7VXOLL8",
+                    "height": 3000
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step17/Install-Power/",
+            "id": "SGSH0RSK7VXOLIH",
+            "title": "Install Power",
+            "body": "<p>Using a 27/64 in. drill bit, drill a hole in the bottom of the clock and screw the power plug in place.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step17/Install-Power/"
+        },
+        {
+            "stepIndex": 18,
+            "wordCount": 46,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200225_114600.jpg",
+                    "modifiedDate": "2020-03-18 12:00:35.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F8R/K3HB/K7VXOH5N/F8RK3HBK7VXOH5N.jpg",
+                    "imageNotes": [],
+                    "id": "F8RK3HBK7VXOH5N",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200225_114607.jpg",
+                    "modifiedDate": "2020-03-18 12:00:35.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F64/P6KH/K7VXOH5O/F64P6KHK7VXOH5O.jpg",
+                    "imageNotes": [],
+                    "id": "F64P6KHK7VXOH5O",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_092426.jpg",
+                    "modifiedDate": "2020-03-18 12:00:36.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FM9/3QG0/K7VXOH5P/FM93QG0K7VXOH5P.jpg",
+                    "imageNotes": [],
+                    "id": "FM93QG0K7VXOH5P",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200227_092455(0).jpg",
+                    "modifiedDate": "2020-03-18 12:00:38.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F70/2EFB/K7VXOH5S/F702EFBK7VXOH5S.jpg",
+                    "imageNotes": [],
+                    "id": "F702EFBK7VXOH5S",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step18/Assemble-Electronics/",
+            "id": "S31J8MIK7VXOGPK",
+            "title": "Assemble Electronics",
+            "body": "<p>Attach stepper drivers and real time clock to the electronic board. I needed to find a way to secure the Arduino so holes were drilled and a slot was cut for a zip tie. These features have been added to the file found in step 22.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step18/Assemble-Electronics/"
+        },
+        {
+            "stepIndex": 19,
+            "wordCount": 24,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_135135.jpg",
+                    "modifiedDate": "2020-03-18 12:10:30.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FXG/XVG7/K7VXOH91/FXGXVG7K7VXOH91.jpg",
+                    "imageNotes": [],
+                    "id": "FXGXVG7K7VXOH91",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_135149.jpg",
+                    "modifiedDate": "2020-03-18 12:10:31.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F07/N7QC/K7VXOH96/F07N7QCK7VXOH96.jpg",
+                    "imageNotes": [],
+                    "id": "F07N7QCK7VXOH96",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_150934.jpg",
+                    "modifiedDate": "2020-03-18 12:10:32.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FA7/K6MU/K7VXOH98/FA7K6MUK7VXOH98.jpg",
+                    "imageNotes": [],
+                    "id": "FA7K6MUK7VXOH98",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_150948.jpg",
+                    "modifiedDate": "2020-03-18 12:10:35.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F1E/Y191/K7VXOHA0/F1EY191K7VXOHA0.jpg",
+                    "imageNotes": [],
+                    "id": "F1EY191K7VXOHA0",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200213_130249.jpg",
+                    "modifiedDate": "2020-03-18 15:50:13.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F6V/K8GD/K7VXORI4/F6VK8GDK7VXORI4.jpg",
+                    "imageNotes": [],
+                    "id": "F6VK8GDK7VXORI4",
+                    "height": 3024
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200213_134752.jpg",
+                    "modifiedDate": "2020-03-18 15:50:11.0",
+                    "width": 4032,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FYZ/I3NG/K7VXORI2/FYZI3NGK7VXORI2.jpg",
+                    "imageNotes": [],
+                    "id": "FYZI3NGK7VXORI2",
+                    "height": 3024
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step19/Solder-and-Connect-Electronics/",
+            "id": "S5BKNO5K7VXOGPL",
+            "title": "Solder and Connect Electronics",
+            "body": "<p>Following the block diagram, solder all components together. Hot glue the rings in place and secure any stray wires with hot glue as well.<\/p>\n<p><img src=\"https://content.instructables.com/ORIG/FD0/IP70/K84NHUZ7/FD0IP70K84NHUZ7.jpg\"><\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step19/Solder-and-Connect-Electronics/"
+        },
+        {
+            "stepIndex": 20,
+            "wordCount": 110,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_154541.jpg",
+                    "modifiedDate": "2020-03-18 13:50:35.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/F94/HI2V/K7VXOMRA/F94HI2VK7VXOMRA.jpg",
+                    "imageNotes": [],
+                    "id": "F94HI2VK7VXOMRA",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_173552.jpg",
+                    "modifiedDate": "2020-03-18 13:50:38.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FPN/5RDC/K7VXOMRG/FPN5RDCK7VXOMRG.jpg",
+                    "imageNotes": [],
+                    "id": "FPN5RDCK7VXOMRG",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_173922.jpg",
+                    "modifiedDate": "2020-03-18 13:50:40.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FLO/TW21/K7VXOMSJ/FLOTW21K7VXOMSJ.jpg",
+                    "imageNotes": [],
+                    "id": "FLOTW21K7VXOMSJ",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200316_175047.jpg",
+                    "modifiedDate": "2020-03-18 13:50:41.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FP5/DDCW/K7VXOMSK/FP5DDCWK7VXOMSK.jpg",
+                    "imageNotes": [],
+                    "id": "FP5DDCWK7VXOMSK",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_120508.jpg",
+                    "modifiedDate": "2020-03-18 13:50:42.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FHT/I052/K7VXOMSO/FHTI052K7VXOMSO.jpg",
+                    "imageNotes": [],
+                    "id": "FHTI052K7VXOMSO",
+                    "height": 3000
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "20200318_120524.jpg",
+                    "modifiedDate": "2020-03-18 13:50:42.0",
+                    "width": 4000,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FB2/K61L/K7VXOMSQ/FB2K61LK7VXOMSQ.jpg",
+                    "imageNotes": [],
+                    "id": "FB2K61LK7VXOMSQ",
+                    "height": 3000
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step20/Back-Plate/",
+            "id": "ST1P9D1K7VXOGPM",
+            "title": "Back Plate",
+            "body": "<p>Create the back plate by cutting another circle 1/2 in. larger than the face of the clock and a ring with the inner diameter the same as the back of the clock. Glue the ring and circle together with some spring clamps.<\/p>\n<p>Once dry, scribe a line 1/8 in. larger than the inner ring and trim to size using the band saw or disc sander.<\/p>\n<p>Cut a slot 1 in. long 1/4 in. wide at the top of the back using a router or drill bits. Countersink four holes to secure the back into the frame of the clock.<\/p>\n<p>Apply black spray paint and attach to the clock once dry.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step20/Back-Plate/"
+        },
+        {
+            "stepIndex": 21,
+            "wordCount": 1001,
+            "files": [{
+                "image": false,
+                "embedType": "NONE",
+                "name": "Clock.ino",
+                "modifiedDate": "2020-03-23 17:10:23.0",
+                "downloadUrl": "https://content.instructables.com/FXC/XBU1/K84NFZE7/FXCXBU1K84NFZE7.ino",
+                "id": "FXCXBU1K84NFZE7"
+            }],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step21/Arduino-Code/",
+            "id": "SFGF1BNK84NFWIU",
+            "title": "Arduino Code",
+            "body": "<p>The arduino code is commented as well as possible. Keep in mind that I'm not a programmer, I have minimal arduino experience (be kind). The code runs continually checking to see if the current time matches the \"Reset Time\". Because I couldn't think of a way to translate the current time into steps, it only corrects itself once daily (midnight by default). At midnight the gears rotate to the midnight position then wait until 00:01 moving to that time then continues from there. As it currently sits, the clock only loses about 5 seconds over a 24 hour period.<\/p>\n<p>You will need the Stepper and RTClib libraries installed.<\/p>\n<p>I know the code can be optimized by someone with more experience than myself. If you are up to the challenge, please recreate this project for yourself and share your knowledge.<\/p>\n<pre>#include &lt;Stepper.h&gt;\n#include \"RTClib.h\"\nRTC_DS1307 rtc;\n\n#define oneRotation 2038 // the number of steps in one revolution of 28BYJ-48 stepper motor\nStepper hourHand(oneRotation, 3, 5, 4, 6);\nStepper minuteHand(oneRotation, 7, 9, 8, 10);\n#define hourStopSensor 12\n#define minuteStopSensor 11\nint endStep = 0;\n\n// Time dealy for speed of the clock.\nint setDelay1 = 168;\nint setDelay2 = 166;\nint setDelay3 = 5;\n\n// Current time to do math with. \nfloat hr = 0;\nfloat mn = 0;\nfloat sc = 0;\n\n// Set the time of day to reset clock (24 hour format).\nint resetHour = 0;\nint resetMinute = 0;\n\n// Variables to set correct time at startup and reset.\nfloat setTimeStepHour = 0;\nfloat setTimeStepMinute = 0;\nfloat handDelay = 0;\nfloat hourTest = 0;\nfloat minuteTest = 0;\n\n\nvoid setup() {\n  Serial.begin(115200);\n\n  // Setup real time clock and reset hall effect sensors.\n  pinMode(hourStopSensor, INPUT_PULLUP);\n  pinMode(minuteStopSensor, INPUT_PULLUP);\n  rtc.begin();\n\n  // Uncomment line below to set time.\n  //  rtc.adjust(DateTime(2020, 2, 19, 23, 40, 30));\n  //  rtc.adjust(DateTime(F(__DATE__), F(__TIME__)));\n\n  // Set top speed of stepper motors.\n  hourHand.setSpeed(15);\n  minuteHand.setSpeed(15);\n\n\n  // Loop until minute and hour hand are at noon\n  while (digitalRead(hourStopSensor) == LOW ||  digitalRead(minuteStopSensor) == LOW)\n  {\n\n    if (digitalRead(hourStopSensor) == LOW )\n    {\n      hourHand.step(2);\n    }\n    \n    else\n    {\n      delay(3);\n    }\n    \n\n    if (digitalRead(minuteStopSensor) == LOW)\n    {\n      minuteHand.step(3);\n    }\n    \n    else\n    {\n      delay(4);\n    }\n  }\n\n  while (digitalRead(hourStopSensor) != LOW || digitalRead(minuteStopSensor) != LOW)\n  {\n    if (digitalRead(hourStopSensor) != LOW )\n    {\n      hourHand.step(2);\n    }\n    \n    else\n    {\n      delay(3);\n    }\n    \n    if (digitalRead(minuteStopSensor) != LOW)\n    {\n      minuteHand.step(3);\n    }\n    \n    else\n    {\n      delay(4);\n    }  \n  }\n\n  // Get current time\n  DateTime now = rtc.now();\n  hr =  now.hour();\n  mn = now.minute();\n  sc = now.second();\n\n  // Change to 12 hour format \n  if (hr &gt;= 12)\n  {\n    hr = hr - 12;\n  }\n\n  // See what hand must travel across the face further and use that distance \n  // to adjust set time accordingly. \n  hourTest = hr / 12;\n  minuteTest = mn / 60;\n\n  if (hourTest &gt; minuteTest)\n  {\n    handDelay = hourTest;\n  }\n  else\n  {\n    handDelay = minuteTest;\n  }\n\n  // Set current hour\n  setTimeStepHour = (hr * 498) + (mn * 8.3) + ((sc + (handDelay * 36)) * .1383);\n\n  // Set current minute\n  setTimeStepMinute = (mn * 114) + ((sc + (handDelay * 45)) * 1.9);\n\n  // Test which hand will need more steps and set that to the longest step count for the for loop. \n  if (setTimeStepHour &gt; setTimeStepMinute)\n  {\n    endStep = setTimeStepHour;\n  }\n  else\n  {\n    endStep = setTimeStepMinute;\n  }\n\n  for (int i = 0; i &lt;= endStep; i++)\n  {\n    if (i &lt; setTimeStepHour)\n    {\n      hourHand.step(2);\n    }\n    \n    else\n    {\n      delay(3);\n    }\n\n    if (i &lt; setTimeStepMinute)\n    {\n      minuteHand.step(3);\n    }\n\n    else\n    {\n      delay(4);\n    }\n  }\n\n  // Set clock running RPM\n  hourHand.setSpeed(1); \n  minuteHand.setSpeed(1); \n\n}\n\nvoid loop() {\n  // Start clock running loop.\n  for (int i = 0; i &lt; 22; i++)\n  {\n    minuteHand.step(1);\n    delay(setDelay1);\n\n    // Test for reset time, if ready to be reset, break.\n    if (rtc.now().hour() == resetHour &amp;&amp; rtc.now().minute() == resetMinute)\n    {\n      break;\n    }\n  }\n\n  delay(setDelay3);\n\n  for (int i = 0; i &lt; 38; i++)\n  {\n    hourHand.step(1);\n    delay(setDelay1);\n\n    // Test for reset time, if ready to be reset, break.\n    if (rtc.now().hour() == resetHour &amp;&amp; rtc.now().minute() == resetMinute)\n    {\n      break;\n    }\n\n    for (int i = 0; i &lt; 20; i++)\n    {\n      minuteHand.step(1);\n      delay(setDelay2);\n\n      // Test for reset time, if ready to be reset, break.\n      if (rtc.now().hour() == resetHour &amp;&amp; rtc.now().minute() == resetMinute)\n      {\n        break;\n      }\n    }\n  }\n\n  // Reset clock at reset time\n  if (rtc.now().hour() == resetHour &amp;&amp; rtc.now().minute() == resetMinute)\n  {\n    // Change speed of clock\n    hourHand.setSpeed(10);\n    minuteHand.setSpeed(10);\n\n    // Loop till minute and hour hand reach noon.\n     while (digitalRead(hourStopSensor) == LOW ||  digitalRead(minuteStopSensor) == LOW)\n  {\n\n    if (digitalRead(hourStopSensor) == LOW )\n    {\n      hourHand.step(2);\n    }\n    \n    else\n    {\n      delay(3);\n    }\n    \n    if (digitalRead(minuteStopSensor) == LOW)\n    {\n      minuteHand.step(3);\n    }\n    \n    else\n    {\n      delay(4);\n    }\n    \n  }\n\n  while (digitalRead(hourStopSensor) != LOW || digitalRead(minuteStopSensor) != LOW)\n  {\n\n    if (digitalRead(hourStopSensor) != LOW )\n    {\n      hourHand.step(2);\n    }\n    \n    else\n    {\n      delay(3);\n    }\n    \n    if (digitalRead(minuteStopSensor) != LOW)\n    {\n      minuteHand.step(3);\n    }\n    \n    else\n    {\n      delay(4);\n    }  \n  }\n\n    // Wait here until the reset time has passed.\n    while (rtc.now().minute() == resetMinute)\n    {\n      delay(1000);\n    }\n\n    // Get current time\n    DateTime now = rtc.now();\n    hr =  now.hour();\n    mn = now.minute();\n    sc = now.second();\n\n    // Change to 12 hour format\n    if (hr &gt;= 12)\n    {\n      hr = hr - 12;\n    }\n\n    // See what hand must travel across the face further and use that distance \n    // to adjust set time accordingly. \n    hourTest = hr / 12;\n    minuteTest = mn / 60;\n\n    if (hourTest &gt; minuteTest)\n    {\n      handDelay = hourTest;\n    }\n    else\n    {\n      handDelay = minuteTest;\n    }\n\n    // Set current hour\n    setTimeStepHour = (hr * 498) + (mn * 8.3) + ((sc + (handDelay * 36)) * .1383);\n\n    // Set current minute\n    setTimeStepMinute = (mn * 114) + ((sc + (handDelay * 45)) * 1.9);\n\n    // Test which hand will need more steps and set that to the longest step count for the for loop.\n    if (setTimeStepHour &gt; setTimeStepMinute)\n    {\n      endStep = setTimeStepHour;\n    }\n    else\n    {\n      endStep = setTimeStepMinute;\n    }\n\n\n    for (int i = 0; i &lt;= endStep; i++)\n    {\n      if (i &lt; setTimeStepHour)\n      {\n        hourHand.step(2);\n      }\n      \n      else\n      {\n        delay(3);\n      }\n  \n      if (i &lt; setTimeStepMinute)\n      {\n        minuteHand.step(3);\n      }\n  \n      else\n      {\n        delay(4);\n      }\n    }\n\n    hourHand.setSpeed(1); \n    minuteHand.setSpeed(1); \n  }\n}\n<\/pre>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step21/Arduino-Code/"
+        },
+        {
+            "stepIndex": 22,
+            "wordCount": 91,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FW4/KIX6/K7VXOP8E/forge-derivs/1/FW4KIX6K7VXOP8E.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FW4KIX6K7VXOP8E.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FR0/MCOT/KCDDJ5BZ/FR0MCOTKCDDJ5BZ.png",
+                        "imageNotes": [],
+                        "id": "FR0MCOTKCDDJ5BZ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Retaining Ring Segment Stepper Mount.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/FW4/KIX6/K7VXOP8E/FW4KIX6K7VXOP8E.stl",
+                    "id": "FW4KIX6K7VXOP8E",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FW4/KIX6/K7VXOP8E/FW4KIX6K7VXOP8E.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F9X/EHKL/K7VXOP8F/forge-derivs/1/F9XEHKLK7VXOP8F.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F9XEHKLK7VXOP8F.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:51.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FWH/TFVN/KCDDJ4MA/FWHTFVNKCDDJ4MA.png",
+                        "imageNotes": [],
+                        "id": "FWHTFVNKCDDJ4MA",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Ring Gear Segment Basic.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/F9X/EHKL/K7VXOP8F/F9XEHKLK7VXOP8F.stl",
+                    "id": "F9XEHKLK7VXOP8F",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F9X/EHKL/K7VXOP8F/F9XEHKLK7VXOP8F.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FEI/0QPO/K7VXOP8G/forge-derivs/1/FEI0QPOK7VXOP8G.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FEI0QPOK7VXOP8G.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:50.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FNS/EDZ7/KCDDJ4MB/FNSEDZ7KCDDJ4MB.png",
+                        "imageNotes": [],
+                        "id": "FNSEDZ7KCDDJ4MB",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Ring Gear Segment Magnet.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/FEI/0QPO/K7VXOP8G/FEI0QPOK7VXOP8G.stl",
+                    "id": "FEI0QPOK7VXOP8G",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FEI/0QPO/K7VXOP8G/FEI0QPOK7VXOP8G.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FEQ/G9YG/K7VXOP8H/forge-derivs/1/FEQG9YGK7VXOP8H.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FEQG9YGK7VXOP8H.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:47.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F40/6LYF/KCDDJ9FK/F406LYFKCDDJ9FK.png",
+                        "imageNotes": [],
+                        "id": "F406LYFKCDDJ9FK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Hall Effect Sensor Holder.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/FEQ/G9YG/K7VXOP8H/FEQG9YGK7VXOP8H.stl",
+                    "id": "FEQG9YGK7VXOP8H",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FEQ/G9YG/K7VXOP8H/FEQG9YGK7VXOP8H.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FM4/9BEB/K7VXOP8I/forge-derivs/1/FM49BEBK7VXOP8I.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FM49BEBK7VXOP8I.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:49.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FNR/2F0N/KCDDJ4M9/FNR2F0NKCDDJ4M9.png",
+                        "imageNotes": [],
+                        "id": "FNR2F0NKCDDJ4M9",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Retaining Ring Segment Basic.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/FM4/9BEB/K7VXOP8I/FM49BEBK7VXOP8I.stl",
+                    "id": "FM49BEBK7VXOP8I",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FM4/9BEB/K7VXOP8I/FM49BEBK7VXOP8I.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F0L/VLPB/K7VXOP8J/forge-derivs/1/F0LVLPBK7VXOP8J.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F0LVLPBK7VXOP8J.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:47.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FHQ/53SR/KCDDJ9FJ/FHQ53SRKCDDJ9FJ.png",
+                        "imageNotes": [],
+                        "id": "FHQ53SRKCDDJ9FJ",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Retaining Ring Segment Stepper Mount.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/F0L/VLPB/K7VXOP8J/F0LVLPBK7VXOP8J.stl",
+                    "id": "F0LVLPBK7VXOP8J",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F0L/VLPB/K7VXOP8J/F0LVLPBK7VXOP8J.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F9Q/LEMO/K7VXOP8K/forge-derivs/1/F9QLEMOK7VXOP8K.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F9QLEMOK7VXOP8K.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:46.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FMC/A7KK/KCDDJ5BK/FMCA7KKKCDDJ5BK.png",
+                        "imageNotes": [],
+                        "id": "FMCA7KKKCDDJ5BK",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Ring Gear Segment Basic.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/F9Q/LEMO/K7VXOP8K/F9QLEMOK7VXOP8K.stl",
+                    "id": "F9QLEMOK7VXOP8K",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F9Q/LEMO/K7VXOP8K/F9QLEMOK7VXOP8K.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F6C/AUIP/K7VXOP8L/forge-derivs/1/F6CAUIPK7VXOP8L.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F6CAUIPK7VXOP8L.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:45.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F1D/N767/KCDDJSD6/F1DN767KCDDJSD6.png",
+                        "imageNotes": [],
+                        "id": "F1DN767KCDDJSD6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Ring Gear Segment Magnet.STL",
+                    "modifiedDate": "2020-03-18 15:20:25.0",
+                    "downloadUrl": "https://content.instructables.com/F6C/AUIP/K7VXOP8L/F6CAUIPK7VXOP8L.stl",
+                    "id": "F6CAUIPK7VXOP8L",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F6C/AUIP/K7VXOP8L/F6CAUIPK7VXOP8L.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FJ0/H9MH/K7VXOP8M/forge-derivs/1/FJ0H9MHK7VXOP8M.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FJ0H9MHK7VXOP8M.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-09 11:40:29.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FCP/5C67/KCF3U4F1/FCP5C67KCF3U4F1.png",
+                        "imageNotes": [],
+                        "id": "FCP5C67KCF3U4F1",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Spur Gear.STL",
+                    "modifiedDate": "2020-03-18 15:20:26.0",
+                    "downloadUrl": "https://content.instructables.com/FJ0/H9MH/K7VXOP8M/FJ0H9MHK7VXOP8M.stl",
+                    "id": "FJ0H9MHK7VXOP8M",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FJ0/H9MH/K7VXOP8M/FJ0H9MHK7VXOP8M.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F1V/3HKP/K7VXOP8N/forge-derivs/1/F1V3HKPK7VXOP8N.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F1V3HKPK7VXOP8N.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:43.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F94/MVYT/KCDDJ4J4/F94MVYTKCDDJ4J4.png",
+                        "imageNotes": [],
+                        "id": "F94MVYTKCDDJ4J4",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electronics Mount.STL",
+                    "modifiedDate": "2020-03-18 15:20:26.0",
+                    "downloadUrl": "https://content.instructables.com/F1V/3HKP/K7VXOP8N/F1V3HKPK7VXOP8N.stl",
+                    "id": "F1V3HKPK7VXOP8N",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F1V/3HKP/K7VXOP8N/F1V3HKPK7VXOP8N.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FJ7/K7HK/K7VXOP8O/forge-derivs/1/FJ7K7HKK7VXOP8O.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FJ7K7HKK7VXOP8O.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-09 11:40:28.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FYB/J3E0/KCF3U128/FYBJ3E0KCF3U128.png",
+                        "imageNotes": [],
+                        "id": "FYBJ3E0KCF3U128",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Hall Effect Sensor Holder.STL",
+                    "modifiedDate": "2020-03-18 15:20:26.0",
+                    "downloadUrl": "https://content.instructables.com/FJ7/K7HK/K7VXOP8O/FJ7K7HKK7VXOP8O.stl",
+                    "id": "FJ7K7HKK7VXOP8O",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FJ7/K7HK/K7VXOP8O/FJ7K7HKK7VXOP8O.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQ6/62SH/K7VXOP8P/forge-derivs/1/FQ662SHK7VXOP8P.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FQ662SHK7VXOP8P.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:44.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FYL/D2HE/KCDDJYA0/FYLD2HEKCDDJYA0.png",
+                        "imageNotes": [],
+                        "id": "FYLD2HEKCDDJYA0",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Retaining Ring Segment Basic.STL",
+                    "modifiedDate": "2020-03-18 15:20:26.0",
+                    "downloadUrl": "https://content.instructables.com/FQ6/62SH/K7VXOP8P/FQ662SHK7VXOP8P.stl",
+                    "id": "FQ662SHK7VXOP8P",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FQ6/62SH/K7VXOP8P/FQ662SHK7VXOP8P.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step22/STL-Files/",
+            "id": "S8AGJ8LK7VXOGPN",
+            "title": "STL Files",
+            "body": "<p>You will need to print the following quantities of the files:<\/p>\n<ul>\n <li>1 - Hour Ring Gear Segment Magnet<\/li>\n <li>6 - Hour Ring Gear Segment Basic<\/li>\n <li>1 - Hour Retaining Ring Segment Stepper Mount<\/li>\n <li>6 - Hour Retaining Ring Segment Basic<\/li>\n <li>1 - Hour Hall Effect Sensor Holder<\/li>\n <li>1 - Minute Ring Gear Segment Magnet<\/li>\n <li>7 - Minute Ring Gear Segment Basic<\/li>\n <li>1 - Minute Retaining Ring Segment Stepper Mount<\/li>\n <li>6 - Minute Retaining Ring Segment Basic<\/li>\n <li>1 - Minute Hall Effect Sensor Holder<\/li>\n <li>2 - Spur Gear<\/li>\n <li>1 - Electronics Mount<\/li>\n<\/ul>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step22/STL-Files/"
+        },
+        {
+            "stepIndex": 23,
+            "wordCount": 28,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FEJ/263L/K7VXOPCR/forge-derivs/1/FEJ263LK7VXOPCR.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FEJ263LK7VXOPCR.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-09 11:40:25.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FPV/9T64/KCF3TVYR/FPV9T64KCF3TVYR.png",
+                        "imageNotes": [],
+                        "id": "FPV9T64KCF3TVYR",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Retaining Ring Segment Stepper Mount.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/FEJ/263L/K7VXOPCR/FEJ263LK7VXOPCR.sldprt",
+                    "id": "FEJ263LK7VXOPCR",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FEJ/263L/K7VXOPCR/FEJ263LK7VXOPCR.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4M/VPMI/K7VXOPCS/forge-derivs/1/F4MVPMIK7VXOPCS.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F4MVPMIK7VXOPCS.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:42.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FCJ/XCLT/KCDDJY9J/FCJXCLTKCDDJY9J.png",
+                        "imageNotes": [],
+                        "id": "FCJXCLTKCDDJY9J",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Ring Gear Segment Basic.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/F4M/VPMI/K7VXOPCS/F4MVPMIK7VXOPCS.sldprt",
+                    "id": "F4MVPMIK7VXOPCS",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F4M/VPMI/K7VXOPCS/F4MVPMIK7VXOPCS.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FY9/ZAFG/K7VXOPCT/forge-derivs/1/FY9ZAFGK7VXOPCT.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FY9ZAFGK7VXOPCT.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FO1/E9HW/KCDDJS7R/FO1E9HWKCDDJS7R.png",
+                        "imageNotes": [],
+                        "id": "FO1E9HWKCDDJS7R",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Ring Gear Segment Magnet.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/FY9/ZAFG/K7VXOPCT/FY9ZAFGK7VXOPCT.sldprt",
+                    "id": "FY9ZAFGK7VXOPCT",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FY9/ZAFG/K7VXOPCT/FY9ZAFGK7VXOPCT.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FUB/F9IJ/K7VXOPCU/forge-derivs/1/FUBF9IJK7VXOPCU.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FUBF9IJK7VXOPCU.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:41.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F0N/SW0E/KCDDJY8U/F0NSW0EKCDDJY8U.png",
+                        "imageNotes": [],
+                        "id": "F0NSW0EKCDDJY8U",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Hall Effect Sensor Holder.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/FUB/F9IJ/K7VXOPCU/FUBF9IJK7VXOPCU.sldprt",
+                    "id": "FUBF9IJK7VXOPCU",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FUB/F9IJ/K7VXOPCU/FUBF9IJK7VXOPCU.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FIK/87F4/K7VXOPDJ/forge-derivs/1/FIK87F4K7VXOPDJ.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FIK87F4K7VXOPDJ.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:40.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FQ8/TMKT/KCDDJS6A/FQ8TMKTKCDDJS6A.png",
+                        "imageNotes": [],
+                        "id": "FQ8TMKTKCDDJS6A",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Retaining Ring Segment Basic.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/FIK/87F4/K7VXOPDJ/FIK87F4K7VXOPDJ.sldprt",
+                    "id": "FIK87F4K7VXOPDJ",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FIK/87F4/K7VXOPDJ/FIK87F4K7VXOPDJ.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FAD/CZYJ/K7VXOPDK/forge-derivs/1/FADCZYJK7VXOPDK.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FADCZYJK7VXOPDK.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FYW/IHNR/KCDDJ4H8/FYWIHNRKCDDJ4H8.png",
+                        "imageNotes": [],
+                        "id": "FYWIHNRKCDDJ4H8",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Retaining Ring Segment Stepper Mount.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/FAD/CZYJ/K7VXOPDK/FADCZYJK7VXOPDK.sldprt",
+                    "id": "FADCZYJK7VXOPDK",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FAD/CZYJ/K7VXOPDK/FADCZYJK7VXOPDK.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F7R/MPEF/K7VXOPDL/forge-derivs/1/F7RMPEFK7VXOPDL.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F7RMPEFK7VXOPDL.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:37.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F0X/3X69/KCDDJ5B3/F0X3X69KCDDJ5B3.png",
+                        "imageNotes": [],
+                        "id": "F0X3X69KCDDJ5B3",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Ring Gear Segment Basic.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:27.0",
+                    "downloadUrl": "https://content.instructables.com/F7R/MPEF/K7VXOPDL/F7RMPEFK7VXOPDL.sldprt",
+                    "id": "F7RMPEFK7VXOPDL",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F7R/MPEF/K7VXOPDL/F7RMPEFK7VXOPDL.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQ8/0CU2/K7VXOPDM/forge-derivs/1/FQ80CU2K7VXOPDM.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FQ80CU2K7VXOPDM.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:39.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5O/AODM/KCDDJ5B7/F5OAODMKCDDJ5B7.png",
+                        "imageNotes": [],
+                        "id": "F5OAODMKCDDJ5B7",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Ring Gear Segment Magnet.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:28.0",
+                    "downloadUrl": "https://content.instructables.com/FQ8/0CU2/K7VXOPDM/FQ80CU2K7VXOPDM.sldprt",
+                    "id": "FQ80CU2K7VXOPDM",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FQ8/0CU2/K7VXOPDM/FQ80CU2K7VXOPDM.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FBM/H8KU/K7VXOPDN/forge-derivs/1/FBMH8KUK7VXOPDN.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FBMH8KUK7VXOPDN.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:38.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F0I/18U5/KCDDJ9EL/F0I18U5KCDDJ9EL.png",
+                        "imageNotes": [],
+                        "id": "F0I18U5KCDDJ9EL",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Spur Gear.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:28.0",
+                    "downloadUrl": "https://content.instructables.com/FBM/H8KU/K7VXOPDN/FBMH8KUK7VXOPDN.sldprt",
+                    "id": "FBMH8KUK7VXOPDN",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FBM/H8KU/K7VXOPDN/FBMH8KUK7VXOPDN.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F42/PDAG/K7VXOPDO/forge-derivs/1/F42PDAGK7VXOPDO.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F42PDAGK7VXOPDO.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:35.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F6Z/P1YB/KCDDJ9EI/F6ZP1YBKCDDJ9EI.png",
+                        "imageNotes": [],
+                        "id": "F6ZP1YBKCDDJ9EI",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Electronics Mount.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:28.0",
+                    "downloadUrl": "https://content.instructables.com/F42/PDAG/K7VXOPDO/F42PDAGK7VXOPDO.sldprt",
+                    "id": "F42PDAGK7VXOPDO",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F42/PDAG/K7VXOPDO/F42PDAGK7VXOPDO.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FFQ/D75X/K7VXOPDP/forge-derivs/1/FFQD75XK7VXOPDP.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FFQD75XK7VXOPDP.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-09 11:40:23.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FO9/LQPN/KCF3U4F0/FO9LQPNKCF3U4F0.png",
+                        "imageNotes": [],
+                        "id": "FO9LQPNKCF3U4F0",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Hall Effect Sensor Holder.SLDPRT",
+                    "modifiedDate": "2020-03-18 15:20:28.0",
+                    "downloadUrl": "https://content.instructables.com/FFQ/D75X/K7VXOPDP/FFQD75XK7VXOPDP.sldprt",
+                    "id": "FFQD75XK7VXOPDP",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FFQ/D75X/K7VXOPDP/FFQD75XK7VXOPDP.sldprt",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FV8/G4F5/K7VXOPDQ/forge-derivs/1/FV8G4F5K7VXOPDQ.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FV8G4F5K7VXOPDQ.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 15:40:35.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FGD/F76N/KCDDJ4H6/FGDF76NKCDDJ4H6.png",
+                        "imageNotes": [],
+                        "id": "FGDF76NKCDDJ4H6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Retaining Ring Segment Basic.sldprt",
+                    "modifiedDate": "2020-03-18 15:20:28.0",
+                    "downloadUrl": "https://content.instructables.com/FV8/G4F5/K7VXOPDQ/FV8G4F5K7VXOPDQ.sldprt",
+                    "id": "FV8G4F5K7VXOPDQ",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FV8/G4F5/K7VXOPDQ/FV8G4F5K7VXOPDQ.sldprt",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step23/Solidworks-Files/",
+            "id": "SFKMWMTK7VXOL9S",
+            "title": "Solidworks Files",
+            "body": "<p>These are the original Solidworks files used to create the STLs found in the previous step. Feel free to edit and change my files as you see fit.<\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step23/Solidworks-Files/"
+        },
+        {
+            "stepIndex": 24,
+            "wordCount": 34,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F4I/T7HM/KA3XGTTO/forge-derivs/1/F4IT7HMKA3XGTTO.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F4IT7HMKA3XGTTO.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 10:20:11.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FQ4/8RTO/KCDDISUC/FQ48RTOKCDDISUC.png",
+                        "imageNotes": [],
+                        "id": "FQ48RTOKCDDISUC",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Hour Retaining Ring.STL",
+                    "modifiedDate": "2020-05-12 11:50:02.0",
+                    "downloadUrl": "https://content.instructables.com/F4I/T7HM/KA3XGTTO/F4IT7HMKA3XGTTO.stl",
+                    "id": "F4IT7HMKA3XGTTO",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F4I/T7HM/KA3XGTTO/F4IT7HMKA3XGTTO.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FO4/R6EE/KA3XGTTP/forge-derivs/1/FO4R6EEKA3XGTTP.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FO4R6EEKA3XGTTP.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 10:20:11.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FFQ/51GF/KCDDISU4/FFQ51GFKCDDISU4.png",
+                        "imageNotes": [],
+                        "id": "FFQ51GFKCDDISU4",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Minute Retaining Ring.STL",
+                    "modifiedDate": "2020-05-12 11:50:02.0",
+                    "downloadUrl": "https://content.instructables.com/FO4/R6EE/KA3XGTTP/FO4R6EEKA3XGTTP.stl",
+                    "id": "FO4R6EEKA3XGTTP",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FO4/R6EE/KA3XGTTP/FO4R6EEKA3XGTTP.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F31/7J2D/KA3XGTTQ/forge-derivs/1/F317J2DKA3XGTTQ.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "F317J2DKA3XGTTQ.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 10:51:03.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F5G/NMR7/KCDDIY0E/F5GNMR7KCDDIY0E.png",
+                        "imageNotes": [],
+                        "id": "F5GNMR7KCDDIY0E",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Ring Gear Hour.STL",
+                    "modifiedDate": "2020-05-12 11:50:02.0",
+                    "downloadUrl": "https://content.instructables.com/F31/7J2D/KA3XGTTQ/F317J2DKA3XGTTQ.stl",
+                    "id": "F317J2DKA3XGTTQ",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/F31/7J2D/KA3XGTTQ/F317J2DKA3XGTTQ.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FS2/9TFW/KA3XGTTR/forge-derivs/1/FS29TFWKA3XGTTR.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "FS29TFWKA3XGTTR.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2020-07-08 10:51:02.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FEA/8FDO/KCDDIY0D/FEA8FDOKCDDIY0D.png",
+                        "imageNotes": [],
+                        "id": "FEA8FDOKCDDIY0D",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Ring Gear Minute.STL",
+                    "modifiedDate": "2020-05-12 11:50:02.0",
+                    "downloadUrl": "https://content.instructables.com/FS2/9TFW/KA3XGTTR/FS29TFWKA3XGTTR.stl",
+                    "id": "FS29TFWKA3XGTTR",
+                    "embedResourceUrl": "https://content.instructables.com/ORIG/FS2/9TFW/KA3XGTTR/FS29TFWKA3XGTTR.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/Mesmerizing-Magnetic-Wall-Clock/step24/Conclusion/",
+            "id": "SNYGT05K84NIFS9",
+            "title": "Conclusion",
+            "body": "<p>This clock turned out better than I had anticipated. Having minimal Arduino experience, I'm glad with how it turned out and how accurate it is. It looks great and functions just as I'd hoped.<\/p>\n<p style=\"text-align: center;\"><img src=\"https://content.instructables.com/ORIG/FMN/WT3W/K84NJK1Q/FMNWT3WK84NJK1Q.gif\" style=\"background-color: initial;\"><\/p>",
+            "url": "https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/step24/Conclusion/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "clocks",
+            "title": "Clocks",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/EMNO2AAK7VXOGP8",
+    "modifiedDate": "2020-07-21 15:42:02.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": true,
+    "files": [
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Block Diagram.jpg",
+            "modifiedDate": "2020-03-24 10:01:06.0",
+            "width": 1346,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FD0/IP70/K84NHUZ7/FD0IP70K84NHUZ7.jpg",
+            "imageNotes": [],
+            "id": "FD0IP70K84NHUZ7",
+            "height": 833
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "DSC_7941.jpg",
+            "modifiedDate": "2020-03-23 16:50:56.0",
+            "width": 5829,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FCS/EA0G/K84NFVPQ/FCSEA0GK84NFVPQ.jpg",
+            "imageNotes": [],
+            "id": "FCSEA0GK84NFVPQ",
+            "height": 3943
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "Edit 1.jpg",
+            "modifiedDate": "2020-03-23 16:50:59.0",
+            "width": 4200,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/F1L/470E/K84NFVPT/F1L470EK84NFVPT.jpg",
+            "imageNotes": [],
+            "id": "F1L470EK84NFVPT",
+            "height": 2800
+        },
+        {
+            "image": true,
+            "embedType": "NONE",
+            "name": "50-percent.gif",
+            "modifiedDate": "2020-03-24 17:30:20.0",
+            "width": 648,
+            "mosaic": false,
+            "downloadUrl": "https://content.instructables.com/FMN/WT3W/K84NJK1Q/FMNWT3WK84NJK1Q.gif",
+            "imageNotes": [],
+            "id": "FMNWT3WK84NJK1Q",
+            "height": 540
+        }
+    ],
+    "status": "PUBLISHED",
+    "featuredDate": "2020-03-26 11:09:23.0"
+}

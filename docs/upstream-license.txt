@@ -1,0 +1,5 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/Mesmerizing-Magnetic-Wall-Clock/ by tomatoskins.
+Covers the article text, the 16 attached STL and 12 SLDPRT files, the attached Clock.ino and the author photos/diagram.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+Not mirrored: 50-percent.gif (intro animation; Instructables answered HTTP 422).
